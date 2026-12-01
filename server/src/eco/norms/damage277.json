@@ -1,0 +1,63 @@
+{
+  "version": "2026-01-01",
+  "source": "Наказ Мінекоенерго від 28.04.2020 № 277",
+  "valid_from": "2026-01-01",
+  "min_wage_uah": 8647,
+  "wage_multiplier": 1.1,
+  "settlement_Knas": [
+    { "max_pop": 100000, "Knas": 1.0, "label": "до 100 тис. осіб", "source": "Наказ № 277, табл. 1 додатка 1" },
+    { "max_pop": 250000, "Knas": 1.2, "label": "100–250 тис. осіб", "source": "Наказ № 277, табл. 1 додатка 1" },
+    { "max_pop": 500000, "Knas": 1.35, "label": "250–500 тис. осіб", "source": "Наказ № 277, табл. 1 додатка 1" },
+    { "max_pop": 1000000, "Knas": 1.55, "label": "500 тис. – 1 млн осіб", "source": "Наказ № 277, табл. 1 додатка 1" },
+    { "max_pop": 999999999, "Knas": 1.8, "label": "понад 1 млн осіб (м. Київ)", "source": "Наказ № 277, табл. 1 додатка 1" }
+  ],
+  "settlement_Kf": {
+    "industrial": { "Kf": 1.25, "label": "Промисловий / адміністративний центр", "source": "Наказ № 277, табл. 2 додатка 1" },
+    "resort": { "Kf": 1.65, "label": "Курортно-рекреаційна зона", "source": "Наказ № 277, табл. 2 додатка 1" },
+    "residential": { "Kf": 1.0, "label": "Житлова / звичайна забудова", "source": "Наказ № 277, табл. 2 додатка 1" }
+  },
+  "pollutants_277": {
+    "NO2": {
+      "name": "Діоксид азоту (NO2)",
+      "gdk_sd_mg_m3": 0.04,
+      "is_highly_toxic_or_carcinogen": false,
+      "source": "Наказ № 277, п. 5.3; Наказ МОЗ № 52",
+      "valid_from": "2020-05-26"
+    },
+    "SO2": {
+      "name": "Діоксид сірки (SO2)",
+      "gdk_sd_mg_m3": 0.05,
+      "is_highly_toxic_or_carcinogen": false,
+      "source": "Наказ № 277, п. 5.3; Наказ МОЗ № 52",
+      "valid_from": "2020-05-26"
+    },
+    "CO": {
+      "name": "Оксид вуглецю (CO)",
+      "gdk_sd_mg_m3": 3.0,
+      "is_highly_toxic_or_carcinogen": false,
+      "source": "Наказ № 277, п. 5.3; Наказ МОЗ № 52",
+      "valid_from": "2020-05-26"
+    },
+    "PM10": {
+      "name": "Речовини у вигляді суспендованих твердих частинок (ТЧ10)",
+      "gdk_sd_mg_m3": 0.06,
+      "is_highly_toxic_or_carcinogen": false,
+      "source": "Наказ № 277, п. 5.3; Наказ МОЗ № 52",
+      "valid_from": "2020-05-26"
+    },
+    "BENZOPYRENE": {
+      "name": "Бенз(а)пірен (канцероген, 1 клас)",
+      "gdk_sd_mg_m3": 0.000001,
+      "is_highly_toxic_or_carcinogen": true,
+      "source": "Наказ № 277, п. 5.3 (множник 10 для канцерогенів)",
+      "valid_from": "2020-05-26"
+    },
+    "UNKNOWN_SUBSTANCE": {
+      "name": "Речовина без встановленого ГДК/ОБРВ",
+      "gdk_sd_mg_m3": null,
+      "is_highly_toxic_or_carcinogen": false,
+      "source": "Наказ № 277, п. 5.3 (Ai = 500 при відсутності ГДК)",
+      "valid_from": "2020-05-26"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "version": "2026-01-01",
+  "pollutants": {
+    "PM2.5": {
+      "name": "Тверді частки ТЧ2.5",
+      "unit": "ug/m3",
+      "gdk_mr": null,
+      "gdk_sd": 35,
+      "limit_827_annual": 25,
+      "hazard_class": 3,
+      "physical_max": 2000,
+      "source": "Наказ МОЗ № 52 від 14.01.2020; ПКМУ № 827 від 14.08.2019",
+      "valid_from": "2020-01-14"
+    },
+    "PM10": {
+      "name": "Тверді частки ТЧ10",
+      "unit": "ug/m3",
+      "gdk_mr": 300,
+      "gdk_sd": 60,
+      "limit_827_daily": 50,
+      "max_exceedances_year": 35,
+      "hazard_class": 3,
+      "physical_max": 3000,
+      "source": "Наказ МОЗ № 52 від 14.01.2020; ПКМУ № 827 від 14.08.2019",
+      "valid_from": "2020-01-14"
+    },
+    "NO2": {
+      "name": "Діоксид азоту",
+      "unit": "ug/m3",
+      "gdk_mr": 200,
+      "gdk_sd": 40,
+      "limit_827_hourly": 200,
+      "hazard_class": 2,
+      "physical_max": 2000,
+      "source": "Наказ МОЗ № 52 від 14.01.2020 (0.2 / 0.04 мг/м3)",
+      "valid_from": "2020-01-14"
+    },
+    "SO2": {
+      "name": "Діоксид сірки",
+      "unit": "ug/m3",
+      "gdk_mr": 500,
+      "gdk_sd": 50,
+      "limit_827_daily": 125,
+      "hazard_class": 3,
+      "physical_max": 3000,
+      "source": "Наказ МОЗ № 52 від 14.01.2020 (0.5 / 0.05 мг/м3)",
+      "valid_from": "2020-01-14"
+    },
+    "O3": {
+      "name": "Озон",
+      "unit": "ug/m3",
+      "gdk_mr": 160,
+      "gdk_sd": 30,
+      "limit_827_8h": 120,
+      "hazard_class": 1,
+      "physical_max": 1000,
+      "source": "Наказ МОЗ № 52 від 14.01.2020; ПКМУ № 827 від 14.08.2019",
+      "valid_from": "2020-01-14"
+    },
+    "CO": {
+      "name": "Оксид вуглецю",
+      "unit": "mg/m3",
+      "gdk_mr": 5,
+      "gdk_sd": 3,
+      "limit_827_8h": 10,
+      "hazard_class": 4,
+      "physical_max": 100,
+      "source": "Наказ МОЗ № 52 від 14.01.2020 (5.0 / 3.0 мг/м3)",
+      "valid_from": "2020-01-14"
+    }
+  }
+}
